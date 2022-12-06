@@ -27,10 +27,8 @@ Cara kerja API: <br>
 *	Server memberikan respon ke API
 *	API menyampaikan respon ke aplikasi
 
-Tampilan pemesanan tiket kereta KAI Access
-<img src="
-![image](https://user-images.githubusercontent.com/80623591/205899306-c0ec4e27-b142-47db-8cc8-49523e79cb15.png)
-" width="200">
+Tampilan pemesanan tiket kereta KAI Access <br>
+<img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/contoh-tampilan-pemesanan-tiket-kai-access.png?raw=true" width="200">
 
 Tampilan pembayaran tiket melalui aplikasi Jenius <br>
 <img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/contoh-tampilan-pembayaran-jenius.png?raw=true" width="200">

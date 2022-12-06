@@ -32,15 +32,15 @@ Diagram ini biasa digunakan apabila sebuah perusahaan ingin mengidentifikasi uru
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/process-system-realization-pencarian-jadwal-perjalanan.png" width="400"> <br>
 ### Process System Realization Diagram (Invoicing) <br>
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/process-system-realization-pemesanan-invoicing.png" width="400"> <br>
-### Sequence Diagram (Pemesanan Tiket) <br>
-<img src="" width="400"> <br>
 ### Process System Realization Diagram (Pembayaran) <br>
 <img src="" width="400"> <br>
 ### Process System Realization Diagram (Verifikasi) <br>
 <img src="" width="400"> <br>
-### Sequence Diagram (Pembayaran) <br>
-<img src="" width="400"> <br>
 ### Process System Realization Diagram (Reschedule) <br>
+<img src="" width="400"> <br>
+### Sequence Diagram (Pemesanan Tiket) <br>
+<img src="" width="400"> <br>
+### Sequence Diagram (Pembayaran) <br>
 <img src="" width="400"> <br>
 ### Sequence Diagram (Reschedule) <br>
 <img src="" width="400"> <br>

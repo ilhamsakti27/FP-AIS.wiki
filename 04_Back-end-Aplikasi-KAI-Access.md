@@ -6,48 +6,44 @@
 
 # Registrasi akun 
 
-Endpoint : `POST {{KAI}}` 
-<br>
-Body Request : name, email, noTelp, NoIdentitas, TipeIdentitas, TglLahir, jenisKelamin, password, konfirmasiPassword
-<br>
+Endpoint : `POST {{KAI}}api/register` <br>
+Body Request : member_email, member_nama, member_nohp, member_notandapengenal, member_pass1, member_pass2, member_tandapengenal, member_tanggallahir<br>
 Authorization : -
 
 Contoh payload: 
 ```json
 {
-    "name" : "Fairuz Azka",
-    "email" : "fairuzazkamaulana@gmail.com",
-    "noTelp" : "085869696969",
-    "NoIdentitas" : "314123456789012",
-    "TipeIdentitas" : "KTP",
-    "TglLahir" : "26/06/2002",
-    "jenisKelamin" : "Laki-Laki",
-    "password" : "Testimoni12345",
-    "konfirmasiPassword" : "Testimoni12345"
+    member_email: "test@gmail.com"
+    member_nama: "testing"
+    member_nohp: "123"
+    member_notandapengenal: "321"
+    member_pass1: "123456"
+    member_pass2: "123456"
+    member_tandapengenal: "ktp"
+    member_tanggallahir: "09-Desember-2022"
 }
 ```
 
 Respon :
 ```json
 {
-    "message" : "Register Successfull",
-    "status" : "200"
+    "message": "Register successfully !!",
+    "username": "rosfandy",
+    "status": 200
 }
 ```
 
 # Login akun
 
-Endpoint : `POST {{KAI}}`
-<br>
-Body Request : email, password
-<br>
+Endpoint : `POST {{KAI}}api/login` <br>
+Body Request : email, password <br>
 Authorization : -
 
 Contoh payload :
 ```json
 {
-    "email" : "fairuzazkamaulana@gmail.com",
-    "password" : "Testimoni12345"
+    "email":"abcd@gmail.com",
+    "password":"123abc"
 }
 ```
 Respon : 
@@ -57,6 +53,8 @@ Respon :
     "status" : "200"
 }
 ```
+
+
 
 # PemesananTiket
 

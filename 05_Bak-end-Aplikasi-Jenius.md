@@ -1,6 +1,8 @@
 # Daftar isi : 
-- [Registrasi Akun](#Registrasi-Akun-Jenius)
-- [Login Akun](#Login-Akun-Jenius)
+- [Registrasi](#Registrasi-Akun-Jenius)
+- [Login](#Login-Akun-Jenius)
+- [Top-Up](#Top-Up-Akun-Jenius)
+- [Payment](#Payment-Akun-Jenius)
 
 # Registrasi Akun Jenius
 

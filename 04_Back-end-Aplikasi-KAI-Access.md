@@ -13,14 +13,14 @@ Authorization : -
 Contoh payload: 
 ```json
 {
-    member_email: "test@gmail.com"
-    member_nama: "testing"
-    member_nohp: "123"
-    member_notandapengenal: "321"
-    member_pass1: "123456"
-    member_pass2: "123456"
-    member_tandapengenal: "ktp"
-    member_tanggallahir: "09-Desember-2022"
+    "member_email": "test@gmail.com",
+    "member_nama": "testing",
+    "member_nohp": "123",
+    "member_notandapengenal": "321",
+    "member_pass1": "123456",
+    "member_pass2": "123456",
+    "member_tandapengenal": "ktp",
+    "member_tanggallahir": "09-Desember-2022"
 }
 ```
 

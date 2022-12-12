@@ -36,14 +36,10 @@ Diagram ini biasa digunakan apabila sebuah perusahaan ingin mengidentifikasi uru
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/process-system-realization-pembayaran.png" width="400"> <br>
 ### e.5. Process System Realization Diagram (Verifikasi) <br>
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/process-system-realization-verifikasi.png" width="400"> <br>
-### e.6. Process System Realization Diagram (Reschedule) <br>
-<img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/process-system-realization-reschedule.png" width="400"> <br>
-### e.7. Sequence Diagram (Pemesanan Tiket) <br>
+### e.6. Sequence Diagram (Pemesanan Tiket) <br>
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/sequence-diagram-pemesanan-tiket.png" width="1000"> <br>
-### e.8. Sequence Diagram (Pembayaran) <br>
+### e.7. Sequence Diagram (Pembayaran) <br>
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/sequence-diagram-pembayaran.png" width="800"> <br>
-### e.9. Sequence Diagram (Reschedule) <br>
-<img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/sequence-diagram-reschedule.png" width="800"> <br>
 
 ## **f.	Enterprise Manageability Diagram** <br>
 Enterprise manageability diagram menunjukkan bagaimana satu atau lebih aplikasi berinteraksi dengan komponen aplikasi dan teknologi yang mendukung manajemen operasional suatu solusi. Diagram ini sebenarnya merupakan filter pada application communication diagram, khusus untuk enterprise management class software. Analisis dapat mengungkapkan duplikasi dan kesenjangan, dan peluang dalam operasi manajemen layanan TI suatu organisasi. Ini akan mengidentifikasi aplikasi sementara, area pementasan, dan infrastruktur yang diperlukan untuk mendukung migrasi (misalnya, lingkungan berjalan paralel, dll). Berikut ini merupakan enterprise manageability diagram KAI Access: <br>
@@ -61,9 +57,7 @@ diagram dapat menunjukkan replikasi data dan kepemilikan sistem dari master refe
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/data-dissemination-diagram-pemesanan-tiket.png" width="600"> <br>
 #### g.2.2. Data Dissemination Diagram: Pencarian Jadwal
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/data-dissemination-diagram-pencarian-tiket.png" width="600"><br>
-#### g.2.3. Data Dissemination Diagram: Reschedule
-<img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/data-dissemination-diagram-reschedule.png" width="600"><br>
-#### g.2.4. Data Dissemination Diagram: Bayar Tiket
+#### g.2.3. Data Dissemination Diagram: Bayar Tiket
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/Arsitektur%20Application%20Sistem/data-dissemination-diagram-pembayaran-tiket.png" width="600"><br>
 
 ### g.3. Data Security Diagram

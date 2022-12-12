@@ -58,7 +58,7 @@ Respon :
 
 # PemesananTiket
 
-Endpoint : `POST {{KAI}}`
+Endpoint : `POST {{KAI}}/api/booking`
 <br>
 Body Request : "Title, name, TipeIdentitas, NoIdentitas, noTelp, email, Alamat,"
 <br>
@@ -85,7 +85,7 @@ Respon:
 
 # Invoicing Tiket KAI
 
-Endpoint : `POST {{KAI}}`
+Endpoint : `POST {{KAI}}/api/order`
 <br>
 Body Request : "KodePemesanan, KodePembayaran"
 <br>

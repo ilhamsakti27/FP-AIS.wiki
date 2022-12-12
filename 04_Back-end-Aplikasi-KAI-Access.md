@@ -78,7 +78,8 @@ Contoh payload:
 Respon: 
 ```json
 {
-    "message" : "Ticket Order Successfull"
+    "message" : "Ticket Order Successfull",
+    "kode_booking":"22a3bc8a-ee6f-770f-3be5-a58f287de6c7"
 }
 ```
 

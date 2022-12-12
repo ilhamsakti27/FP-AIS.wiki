@@ -83,7 +83,7 @@ Respon:
 }
 ```
 
-# Pembayaran Tiket KAI
+# Invoicing Tiket KAI
 
 Endpoint : `POST {{KAI}}`
 <br>
@@ -94,15 +94,15 @@ Authorization : -
 Contoh payload : 
 ```json
 {
-    "KodePemesanan" : "X9XX9X9",
-    "KodePembayaran" : "1234567890123"
+    "kode_booking" : "X9XX9X9",
+    "kode_bayar" : "1234567890123"
 }
 ```
 
 Respon :
 ```json
 {
-    "message" : "Kode Pembayaran Telah Dikirimkan"
+    "message" : "Pembayaran diterima !"
 }
 ```
 

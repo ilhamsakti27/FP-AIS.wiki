@@ -3,7 +3,7 @@
 
 PT Kereta Api Indonesia (Persero) (disingkat KAI atau PT KAI) adalah Badan Usaha Milik Negara Indonesia yang menyelenggarakan jasa angkutan kereta api. Layanan PT KAI meliputi angkutan penumpang (kelas ekonomi, kelas bisnis, kelas eksekutif, kelas luxury, lokal dan komuter, kereta api bandara, kereta wisata) dan barang (kereta barang peti kemas, kereta barang semen, kereta barang bahan bakar, kereta barang pupuk, dan kereta barang cepat). Untuk melayani kereta penumpang PT Kereta Api Indonesia meluncurkan aplikasi KAI Access. Dengan aplikasi tersebut, penumpang dimudahkan dalam melakukan pemesanan, pembatan, dan ubah jadwal tiket kereta api.
 
-<img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/contoh-tampilan-kai-access-1.jpg?raw=true" width="300"> &nbsp;
+<img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/contoh-tampilan-kai-access-1.jpg?raw=true" width="300">&nbsp;
 
 <img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/contoh-tampilan-kai-access-2.jpg?raw=true" width="300">
 

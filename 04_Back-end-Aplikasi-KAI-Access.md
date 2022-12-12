@@ -67,13 +67,11 @@ Authorization : -
 Contoh payload:
 ```json 
 {
-    "Title" : "Tuan"
-    "name" : "fairuzazkamaulana"
-    "TipeIdentitas" : "KTP"
-    "NoIdentitas" : "314123456789012"
-    "noTelp" : "085869696969"
-    "email" : "fairuzazkamaulana@gmail.com"
-    "Alamat" : "Jakarta"
+    "no_id" : "penumpang_notandapengenal",
+    "no_hp" : "1321321",
+    "nama" : "penumpang_nama",    
+    "title": "penumpang_title",
+    "email": "penumpang_email"
 }
 ```
 

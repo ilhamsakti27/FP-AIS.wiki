@@ -20,8 +20,7 @@ Contoh payload :
     "nik": "317453267430001",
     "pin": "123456",
     "email": "test@gmail.com",
-    "password": "test123",
-    "roles": ["user"]
+    "password": "test123"
 }
 ```
 Response:

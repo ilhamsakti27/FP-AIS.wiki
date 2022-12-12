@@ -17,7 +17,7 @@ Untuk melayani nasabanya, Bank BTPN melncurkan  aplikasi Jenius. Sebuah aplikasi
 <img src="https://raw.githubusercontent.com/ilhamsakti27/FP-AIS/main/images/contoh-tampilan-jenius.png" width="500">
 
 # Integrasi KAI Access & Jenius
-Topik final project kami adalah mengintegrasikan aplikasi KAI Access dengan aplikasi Jenius. KAI Access berfungsi sebagai tempat pembelian tiket kereta api secara online dan aplikasi Jenius diterapkan sebagai alat pembayaran tiket yang terlah dipesan.
+Topik final project kami adalah mengintegrasikan aplikasi KAI Access dengan aplikasi Jenius. KAI Access berfungsi sebagai tempat pembelian tiket kereta api secara online dan aplikasi Jenius diterapkan sebagai alat pembayaran tiket yang telah dipesan.
 
 Integrasi KAI Access dan Jenius dilakukan dengan metode Application Programming Interfaces (API). API merupakan interface yang dapat menghubungkan satu aplikasi dengan aplikasi lainnya. Dengan kata lain, peran API adalah sebagai perantara antar berbagai aplikasi berbeda, baik dalam satu platform yang sama atau pun lintas platform.
 

@@ -103,4 +103,4 @@ mewakili pengelompokan fungsi bisnis, layanan, atau komponen aplikasi. Diagram p
 Processing diagram akan menggunakan penerapan dengan cara yang lebih umum, untuk menampilkan unit penerapan. Unit penyebaran dapat disajikan sebagai
 instans komponen di mana komponen aplikasi disebarkan, atau sebagai komponen utilitas fisik yang akan menjadi host yang di-deploy application component (misalnya, server aplikasi). <br>
 Asosiasi antara unit deployment ini akan mewakili koneksi (misalnya, jaringan), sedangkan arus informasi akan menunjukkan sifat informasi yang dipertukarkan. Dalam diagram ini, indikasi tentang persyaratan kapasitas disediakan. Berikut ini merupakan processing diagram KAI Access: <br>
-<img src="https://github.com/ilhamsakti27/FP-AIS/blob/main/images/Arsitektur%20Application%20Sistem/processing-diagram.png?raw=true" width="800">
+<img src="https://user-images.githubusercontent.com/80623591/206956303-c98a6bba-e9b5-4b00-ad91-ebf2f9487c49.png" width="800">
